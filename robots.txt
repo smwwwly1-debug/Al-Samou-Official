@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smwwwly1-debug.github.io/Al-Samou-Official/sitemap.xml
