@@ -6,7 +6,30 @@
 <meta name="theme-color" content="#101827">
 <title>السمعو للمحاسبة والمستودعات</title>
 <style>
-:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 80% 0%,#111 0,transparent 42%),#000;color:#f4f7fb;min-height:100vh;display:flex;flex-direction:column}header{max-width:1050px;width:100%;margin:auto;padding:26px 22px;display:flex;align-items:center;gap:14px}.logo{width:60px;height:60px;object-fit:cover;border-radius:16px}.brand{font-weight:700;font-size:18px}.hero{width:min(100% - 36px,850px);margin:auto;text-align:center;padding:55px 0 75px}.badge{display:inline-block;border:1px solid #2c8e87;color:#7ce6d2;padding:8px 15px;border-radius:30px;font-size:14px}h1{font-size:clamp(32px,6vw,58px);line-height:1.35;margin:22px 0 12px}.accent{color:#5de0c2}.lead{color:#b8c5d4;font-size:18px;line-height:2;max-width:700px;margin:0 auto 30px}.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;max-width:650px;margin:30px auto}.btn{display:flex;align-items:center;justify-content:center;min-height:58px;padding:14px 18px;border:1px solid #2d455c;border-radius:13px;background:#101010;color:#f4f7fb;text-decoration:none;font:700 16px Tahoma,Arial,sans-serif;cursor:pointer}.btn.primary{background:linear-gradient(135deg,#27c9a5,#138a9a);color:#041a1b;border:0}.btn:hover{filter:brightness(1.12)}.note{font-size:13px;color:#91a1b4;line-height:1.8}footer{text-align:center;color:#8393a7;padding:20px;font-size:13px}dialog{width:min(92vw,650px);max-height:85vh;overflow:auto;border:1px solid #36516c;border-radius:18px;background:#050505;color:#f4f7fb;padding:0;box-shadow:0 20px 70px #0009}dialog::backdrop{background:#020817cc}.inside{padding:25px;text-align:right;line-height:2}.inside h2{color:#5de0c2;margin:0 0 12px}.inside h3{color:#5de0c2;margin:18px 0 5px}.inside li{margin:6px 0;color:#d5e0ec}.inside p{color:#c1cedc}.close{float:left;border:0;border-radius:9px;background:#181818;color:#fff;font-size:23px;width:38px;height:38px;cursor:pointer}.inside .btn{margin-top:16px;width:100%}@media(max-width:560px){.actions{grid-template-columns:1fr}.hero{padding-top:35px}.lead{font-size:16px}}
+:root{color-scheme:dark;--bg:#080d0e;--line:#263b39;--text:#f2f7f4;--muted:#a8b8b1;--accent:#9bc9b8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 50% -10%,#1d3430 0,transparent 52%),linear-gradient(180deg,#080d0e,#0b1112 68%,#080d0e);color:var(--text);min-height:100vh;display:flex;flex-direction:column}
+header{max-width:1080px;width:100%;margin:auto;padding:27px 22px;display:flex;align-items:center;gap:14px}
+.logo{width:60px;height:60px;object-fit:contain;border-radius:16px;background:#101a19;padding:5px;border:1px solid var(--line)}
+.brand{font-weight:700;font-size:18px;letter-spacing:.1px}
+.hero{width:min(100% - 36px,900px);margin:auto;text-align:center;padding:58px 0 76px}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid #41695d;color:#b5dece;background:#12221f;padding:9px 16px;border-radius:30px;font-size:13px}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.35;margin:23px 0 14px;letter-spacing:-1px}.accent{color:var(--accent)}
+.lead{color:#b8c7c0;font-size:18px;line-height:2;max-width:710px;margin:0 auto 32px}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;max-width:680px;margin:32px auto}
+.btn{display:flex;align-items:center;justify-content:center;min-height:60px;padding:15px 18px;border:1px solid #314743;border-radius:13px;background:linear-gradient(145deg,#172321,#101817);color:var(--text);text-decoration:none;font:700 15px Tahoma,Arial,sans-serif;cursor:pointer;transition:transform .18s,border-color .18s}
+.btn.primary{background:linear-gradient(135deg,#b6d9c9,#78ad9b);color:#10221d;border:0;box-shadow:0 8px 24px #76b39a24}
+.btn:hover{transform:translateY(-2px);border-color:#78a997}.btn.primary:hover{filter:brightness(1.04)}
+.note{font-size:13px;color:#82958c;line-height:1.9;max-width:650px;margin:0 auto}
+footer{text-align:center;color:#788b82;padding:22px;font-size:12px;border-top:1px solid #1a2926;margin-top:35px}
+dialog{width:min(92vw,680px);max-height:86vh;overflow:auto;border:1px solid #38534a;border-radius:18px;background:#0d1513;color:var(--text);padding:0;box-shadow:0 24px 80px #000b}
+dialog::backdrop{background:#020807d9;backdrop-filter:blur(4px)}
+.inside{padding:27px;text-align:right;line-height:2}.inside h2,.inside h3{color:var(--accent);margin:0 0 12px}.inside h3{margin-top:19px}
+.inside li{margin:7px 0;color:#d3dfd8}.inside p{color:#b8c8c0}
+.close{float:left;border:1px solid #31463f;border-radius:9px;background:#17231f;color:#fff;font-size:23px;width:38px;height:38px;cursor:pointer}
+.inside .btn{margin-top:16px;width:100%}
+@media(max-width:560px){header{padding:20px 17px}.logo{width:52px;height:52px}.brand{font-size:16px}.hero{padding:38px 0 54px}.actions{grid-template-columns:1fr;gap:10px;margin:25px auto}.lead{font-size:16px}.btn{min-height:55px}.inside{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 </style>
 </head>
 <body>
@@ -14,16 +37,15 @@
 <main class="hero">
 <div class="badge">الموقع الرسمي</div>
 <h1>السمعو للمحاسبة<br><span class="accent">والمستودعات</span></h1>
-<p class="lead">برنامج لتنظيم الفواتير والحسابات والمخزون والمستودعات، مع أدوات بحث وتقارير ومزامنة سحابية تجريبية لاستعادة البيانات عند تغيير الجهاز.</p>
+<p class="lead">حل عملي لإدارة الفواتير والحسابات والمخزون والمستودعات، بواجهة عربية واضحة وأدوات تساعدك على متابعة عملك وتنظيم بياناتك.</p>
 <div class="actions">
 <a class="btn primary" href="https://github.com/smwwwly1-debug/Al-Samou-Accounting/releases/download/v1.0.25/Al-Samou-Accounting-Setup.exe">تحميل آخر إصدار – Windows</a>
-<a class="btn primary" href="https://smwwwly1-debug.github.io/Al-Samou-Accounting/app.html" target="_blank" rel="noopener">نسخة الويب — نفس وظائف التطبيق</a>
 <button class="btn" data-open="install">شرح التثبيت</button>
 <button class="btn" data-open="features">كل مزايا التطبيق</button>
 <a class="btn" href="https://wa.me/905378306760?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%A5%D9%84%D9%89%20%D8%AF%D8%B9%D9%85%20%D9%81%D9%86%D9%8A%20%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%B3%D9%85%D8%B9%D9%88." target="_blank" rel="noopener">الدعم الفني</a>
 <a class="btn" href="https://wa.me/905378306760?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D9%83%D9%88%D8%A7%D8%AF%20%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%B3%D9%85%D8%B9%D9%88." target="_blank" rel="noopener">شراء الأكواد</a>
 </div>
-<p class="note">المزامنة السحابية تجريبية حالياً؛ استخدم بيانات اختبار فقط واحتفظ بنسخة JSON احتياطية. لا ترفع بيانات مالية حقيقية قبل اكتمال اختبار المزامنة والأمان.</p>
+<p class="note">للمحافظة على بياناتك، أنشئ نسخة احتياطية دورية واحتفظ بها في مكان آمن.</p>
 </main>
 <dialog id="install"><div class="inside"><button class="close" data-close aria-label="إغلاق">×</button><h2>شرح تحميل وتثبيت نسخة Windows</h2><ol><li>اضغط زر «تحميل آخر إصدار – Windows» وانتظر اكتمال تنزيل الملف.</li><li>افتح مجلد «التنزيلات» وابحث عن <bdi dir="ltr">Al-Samou-Accounting-Setup.exe</bdi>.</li><li>شغّل ملف التثبيت واتبع خطوات معالج التثبيت: Next ثم Install.</li><li>بعد اكتمال التثبيت اضغط Finish وافتح البرنامج من اختصار سطح المكتب أو قائمة ابدأ.</li><li>احتفظ بنسخة احتياطية من بياناتك بشكل دوري.</li></ol><p>إذا واجهت مشكلة أثناء التثبيت، استخدم زر الدعم الفني في الصفحة.</p><button class="btn" data-close>إغلاق</button></div></dialog>
 <dialog id="features"><div class="inside"><button class="close" data-close aria-label="إغلاق">×</button><h2>مزايا تطبيق السمعو</h2>
