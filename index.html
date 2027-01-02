@@ -2,69 +2,51 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="السمعو للمحاسبة والمستودعات — تحميل نسخة Windows ومزايا البرنامج والدعم الفني.">
-<meta name="theme-color" content="#101827">
-<title>السمعو للمحاسبة والمستودعات</title>
+<meta name="description" content="السمعو للمحاسبة والمستودعات — منصة عربية لإدارة الفواتير والحسابات والمخزون، مع تحميل البرنامج وفتح نسخة الويب.">
+<meta name="theme-color" content="#142b2c"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="السمعو | المحاسبة والمستودعات"><meta property="og:description" content="نظّم فواتيرك ومخزونك وحساباتك في مساحة عمل عربية واحدة.">
+<title>السمعو للمحاسبة والمستودعات | الموقع الرسمي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#080d0e;--line:#263b39;--text:#f2f7f4;--muted:#a8b8b1;--accent:#9bc9b8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 50% -10%,#1d3430 0,transparent 52%),linear-gradient(180deg,#080d0e,#0b1112 68%,#080d0e);color:var(--text);min-height:100vh;display:flex;flex-direction:column}
-header{max-width:1080px;width:100%;margin:auto;padding:27px 22px;display:flex;align-items:center;gap:14px}
-.logo{width:60px;height:60px;object-fit:contain;border-radius:16px;background:#101a19;padding:5px;border:1px solid var(--line)}
-.brand{font-weight:700;font-size:18px;letter-spacing:.1px}
-.hero{width:min(100% - 36px,900px);margin:auto;text-align:center;padding:58px 0 76px}
-.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid #41695d;color:#b5dece;background:#12221f;padding:9px 16px;border-radius:30px;font-size:13px}
-h1{font-size:clamp(34px,6vw,62px);line-height:1.35;margin:23px 0 14px;letter-spacing:-1px}.accent{color:var(--accent)}
-.lead{color:#b8c7c0;font-size:18px;line-height:2;max-width:710px;margin:0 auto 32px}
-.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;max-width:680px;margin:32px auto}
-.btn{display:flex;align-items:center;justify-content:center;min-height:60px;padding:15px 18px;border:1px solid #314743;border-radius:13px;background:linear-gradient(145deg,#172321,#101817);color:var(--text);text-decoration:none;font:700 15px Tahoma,Arial,sans-serif;cursor:pointer;transition:transform .18s,border-color .18s}
-.btn.primary{background:linear-gradient(135deg,#b6d9c9,#78ad9b);color:#10221d;border:0;box-shadow:0 8px 24px #76b39a24}
-.btn:hover{transform:translateY(-2px);border-color:#78a997}.btn.primary:hover{filter:brightness(1.04)}
-.note{font-size:13px;color:#82958c;line-height:1.9;max-width:650px;margin:0 auto}
-footer{text-align:center;color:#788b82;padding:22px;font-size:12px;border-top:1px solid #1a2926;margin-top:35px}
-dialog{width:min(92vw,680px);max-height:86vh;overflow:auto;border:1px solid #38534a;border-radius:18px;background:#0d1513;color:var(--text);padding:0;box-shadow:0 24px 80px #000b}
-dialog::backdrop{background:#020807d9;backdrop-filter:blur(4px)}
-.inside{padding:27px;text-align:right;line-height:2}.inside h2,.inside h3{color:var(--accent);margin:0 0 12px}.inside h3{margin-top:19px}
-.inside li{margin:7px 0;color:#d3dfd8}.inside p{color:#b8c8c0}
-.close{float:left;border:1px solid #31463f;border-radius:9px;background:#17231f;color:#fff;font-size:23px;width:38px;height:38px;cursor:pointer}
-.inside .btn{margin-top:16px;width:100%}
-@media(max-width:560px){header{padding:20px 17px}.logo{width:52px;height:52px}.brand{font-size:16px}.hero{padding:38px 0 54px}.actions{grid-template-columns:1fr;gap:10px;margin:25px auto}.lead{font-size:16px}.btn{min-height:55px}.inside{padding:20px}}
+:root{--bg:#f5f6f2;--ink:#1c302e;--muted:#6e7d76;--green:#1b715d;--gold:#c7a56d;--line:#e4e9e1;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,Tahoma,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}.shell{width:min(1160px,calc(100% - 44px));margin:auto}
+.site-header{position:sticky;top:0;z-index:10;background:#f5f6f2eF;backdrop-filter:blur(16px);border-bottom:1px solid #e5e9e2}
+.header-inner{height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:13px;font-weight:800;font-size:18px}.logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(145deg,#e3d2ae,#b9955e);display:grid;place-items:center;color:#233832;font-size:25px;font-weight:900;box-shadow:0 6px 18px #203a2b18}
+.nav{display:flex;align-items:center;gap:27px;color:#5e7068;font-size:14px;font-weight:700}.nav a:hover{color:var(--green)}.nav-cta{padding:10px 17px;border-radius:10px;background:var(--green);color:#fff}
+.hero{position:relative;overflow:hidden;padding:85px 0 72px;background:radial-gradient(ellipse at 85% 15%,#3e725b 0,transparent 38%),linear-gradient(120deg,#142b31,#1c453d 62%,#2b5a48);color:#fff}
+.hero:before{content:"س";position:absolute;left:5%;top:-115px;font-size:510px;line-height:1;font-weight:900;color:#ffffff08;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid #ffffff36;border-radius:40px;background:#ffffff0d;color:#e4d2aa;font-size:13px;font-weight:700}
+h1{font-size:clamp(39px,5.7vw,68px);line-height:1.25;letter-spacing:-1.3px;margin:20px 0 17px;font-weight:900}.hero h1 span{color:#d7c092}.lead{font-size:18px;line-height:2;color:#d1ded6;max-width:620px;margin:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.btn{min-height:52px;padding:12px 21px;border-radius:11px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font:800 15px Tajawal;transition:transform .2s,box-shadow .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-gold{background:linear-gradient(135deg,#e0cca2,#bd995e);color:#25352f;box-shadow:0 9px 24px #0002}.btn-glass{border:1px solid #ffffff4a;color:#fff;background:#ffffff0c}.hero-note{margin-top:15px;color:#aebfb5;font-size:12px}
+.preview{position:relative;border:1px solid #ffffff35;border-radius:23px;padding:13px;background:#ffffff12;box-shadow:0 28px 70px #071b184d;transform:rotate(-1deg)}
+.preview-top{display:flex;align-items:center;gap:6px;padding:8px 9px 15px}.dot{width:8px;height:8px;border-radius:50%;background:#d7c092}.preview-title{margin-right:auto;color:#dbe7df;font-size:11px}.preview-body{background:#f7f8f4;border-radius:14px;padding:17px;color:#20352e;min-height:275px}
+.preview-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e5e9e2;padding-bottom:12px}.preview-head b{font-size:16px}.preview-head small{color:#849087}.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:13px 0}.mini-stat{background:#fff;border:1px solid #e9ede7;border-radius:9px;padding:10px}.mini-stat small{display:block;color:#839088;font-size:10px}.mini-stat b{font-size:18px;color:#1c705d}.chart{height:95px;border-radius:10px;background:linear-gradient(180deg,#e7f1e9,#f7f8f4);position:relative;overflow:hidden}.chart svg{width:100%;height:100%}.rows{display:grid;gap:7px;margin-top:11px}.row{height:8px;border-radius:8px;background:#e7ebe5}.row:nth-child(2){width:78%}.row:nth-child(3){width:88%}
+.section{padding:78px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 35px}.kicker{color:var(--green);font-weight:800;font-size:13px}.section h2{font-size:clamp(28px,4vw,39px);line-height:1.35;margin:8px 0 12px;font-weight:900}.section-head p{color:var(--muted);font-size:16px;margin:0}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:#fff;border:1px solid var(--line);border-radius:17px;padding:23px;min-height:180px;box-shadow:0 5px 18px #20382c07}.feature-icon{width:43px;height:43px;border-radius:13px;background:#e9f2eb;color:var(--green);display:grid;place-items:center;font-size:21px;margin-bottom:15px}.feature h3{margin:0 0 7px;font-size:18px}.feature p{margin:0;color:#748179;font-size:14px;line-height:1.9}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}.download-card{background:linear-gradient(150deg,#1a3437,#244c40);border-radius:22px;padding:34px;color:white;box-shadow:0 18px 40px #173b2d1b}.download-card .tag{color:#d8c292;font-size:13px;font-weight:800}.download-card h2{font-size:31px;line-height:1.4;margin:10px 0}.download-card p{color:#d0ded5}.download-card .btn{margin-top:14px}.checklist{display:grid;gap:16px}.check{display:flex;gap:14px;align-items:flex-start}.check-mark{flex:0 0 28px;height:28px;border-radius:50%;background:#e5f1e8;color:#27745c;display:grid;place-items:center;font-weight:900}.check b{display:block;margin-bottom:3px}.check span{color:#748179;font-size:14px}
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px}.step:before{counter-increment:step;content:"0" counter(step);font-size:24px;color:#c2a16a;font-weight:900}.step h3{margin:6px 0}.step p{margin:0;color:#748179;font-size:14px}
+.cta{background:#e8eee6;border:1px solid #dce6db;border-radius:22px;padding:36px;text-align:center}.cta h2{margin:0 0 8px}.cta p{color:#718077;margin:0 0 18px}
+footer{padding:26px 0;color:#829087;border-top:1px solid var(--line);font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:850px){.hero-grid,.split{grid-template-columns:1fr;gap:35px}.preview{max-width:560px;margin:auto;width:100%}.feature-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.hero{padding:60px 0}.nav{gap:14px}}
+@media(max-width:560px){.shell{width:min(100% - 30px,1160px)}.header-inner{height:70px}.brand{font-size:15px}.logo{width:40px;height:40px}.nav a:not(.nav-cta){display:none}.nav-cta{font-size:12px;padding:8px 12px}.hero{padding:46px 0 52px}h1{font-size:39px}.lead{font-size:15px}.actions{display:grid}.btn{width:100%}.preview-body{padding:12px}.mini-stat{padding:7px}.mini-stat b{font-size:15px}.section{padding:55px 0}.feature-grid{grid-template-columns:1fr}.download-card{padding:25px}.cta{padding:25px 18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
-</style>
-</head>
-<body>
-<header><img class="logo" src="./logo.svg" alt="شعار السمعو"><div class="brand">السمعو للمحاسبة والمستودعات</div></header>
-<main class="hero">
-<div class="badge">الموقع الرسمي</div>
-<h1>السمعو للمحاسبة<br><span class="accent">والمستودعات</span></h1>
-<p class="lead">حل عملي لإدارة الفواتير والحسابات والمخزون والمستودعات، بواجهة عربية واضحة وأدوات تساعدك على متابعة عملك وتنظيم بياناتك.</p>
-<div class="actions">
-<a class="btn primary" href="https://github.com/smwwwly1-debug/Al-Samou-Accounting/releases/download/v1.0.25/Al-Samou-Accounting-Setup.exe">تحميل آخر إصدار – Windows</a>
-<button class="btn" data-open="install">شرح التثبيت</button>
-<button class="btn" data-open="features">كل مزايا التطبيق</button>
-<a class="btn" href="https://wa.me/905378306760?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%A5%D9%84%D9%89%20%D8%AF%D8%B9%D9%85%20%D9%81%D9%86%D9%8A%20%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%B3%D9%85%D8%B9%D9%88." target="_blank" rel="noopener">الدعم الفني</a>
-<a class="btn" href="https://wa.me/905378306760?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D9%83%D9%88%D8%A7%D8%AF%20%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%B3%D9%85%D8%B9%D9%88." target="_blank" rel="noopener">شراء الأكواد</a>
-</div>
-<p class="note">للمحافظة على بياناتك، أنشئ نسخة احتياطية دورية واحتفظ بها في مكان آمن.</p>
-</main>
-<dialog id="install"><div class="inside"><button class="close" data-close aria-label="إغلاق">×</button><h2>شرح تحميل وتثبيت نسخة Windows</h2><ol><li>اضغط زر «تحميل آخر إصدار – Windows» وانتظر اكتمال تنزيل الملف.</li><li>افتح مجلد «التنزيلات» وابحث عن <bdi dir="ltr">Al-Samou-Accounting-Setup.exe</bdi>.</li><li>شغّل ملف التثبيت واتبع خطوات معالج التثبيت: Next ثم Install.</li><li>بعد اكتمال التثبيت اضغط Finish وافتح البرنامج من اختصار سطح المكتب أو قائمة ابدأ.</li><li>احتفظ بنسخة احتياطية من بياناتك بشكل دوري.</li></ol><p>إذا واجهت مشكلة أثناء التثبيت، استخدم زر الدعم الفني في الصفحة.</p><button class="btn" data-close>إغلاق</button></div></dialog>
-<dialog id="features"><div class="inside"><button class="close" data-close aria-label="إغلاق">×</button><h2>مزايا تطبيق السمعو</h2>
-<h3>الفواتير والمبيعات والمشتريات</h3><ul><li>إنشاء وإدارة فواتير البيع والشراء والمرتجعات.</li><li>بحث سريع عن الأصناف بالاسم أو جزء منه أو الكود والباركود.</li><li>إدارة الزبائن والموردين والأسعار والكميات.</li></ul>
-<h3>الحسابات والسندات</h3><ul><li>متابعة الحسابات والأرصدة والسندات وفق الوظائف المتاحة في الإصدار.</li><li>تنظيم عمليات القبض والصرف ومراجعة حركات الحساب.</li></ul>
-<h3>المخزون والمستودعات</h3><ul><li>إدارة المواد والكميات وحركات المخزون.</li><li>متابعة المستودعات وتقارير المواد.</li></ul>
-<h3>التقارير والطباعة</h3><ul><li>عرض تقارير المبيعات والمشتريات والمخزون.</li><li>طباعة المستندات والتقارير حسب الإمكانات المتوفرة في الإصدار.</li></ul>
-<h3>المواصفات الهندسية الكاملة لنسخة Windows</h3>
-<p>تم نشر البرومبت الهندسي الرئيسي الذي يجمع جميع المتطلبات التفصيلية لبناء نظام ERP متكامل، ويشمل البنية وواجهة RTL واختصارات لوحة المفاتيح والعمل دون اتصال والمزامنة، والمحاسبة المتقدمة، والمخزون والمستودعات، والفواتير ونقاط البيع والطباعة، والأنظمة المتخصصة، والتقارير والأمان، ومخطط قاعدة البيانات والمعادلات والاختبارات ومراحل التنفيذ.</p>
-<ul><li>المحاسبة العامة: دليل حسابات هرمي، قيود يومية، قبض وصرف، شيكات، عملات وفروقات صرف، مراكز كلفة وموازنات، أصول ثابتة وتسوية بنكية.</li><li>المخزون: مستودعات ومناقلات، باركودات ووحدات متعددة، تشغيلات وأرقام تسلسلية وصلاحية وضمان، ستة مستويات تسعير، تكلفة مرجحة وجرد.</li><li>المبيعات والمشتريات: فواتير متعددة البنود، مرتجعات، خصومات وضريبة وعروض ترويجية ومصاريف إضافية ودفعات متعددة.</li><li>POS: شاشة كاشير، قارئ باركود، تعليق الفواتير، ورديات وإغلاق Z-Report.</li><li>أنظمة متخصصة: التصنيع وBOM، المطاعم والكافيهات، الموارد البشرية والرواتب، الورش، الفنادق، التوزيع والمناديب، والصرافة والحوالات وفق متطلبات الامتثال.</li><li>التقارير والأمان: أكثر من 40 مجموعة تقرير، صلاحيات دقيقة، سجل تدقيق، إقفال الفترات والسنوات.</li><li>قاعدة البيانات: مخطط علائقي شامل وترحيلات واختبارات ومعادلات محاسبية ومخزنية موثقة.</li></ul>
-<p><b>تحميل ملف البرومبت الكامل:</b> الملف يحتوي النص الهندسي التفصيلي المطلوب لتطوير نسخة Windows، ويمكن حفظه ومراجعته أو تقديمه لفريق التطوير.</p>
-<a class="btn primary" href="./WINDOWS_ERP_MASTER_PROMPT_AR.md" download>تحميل البرومبت الهندسي الكامل — Windows ERP</a>
-<p><b>تنويه مهم:</b> هذا الملف يحدد مواصفات البناء المطلوبة ولا يعني أن جميع هذه الوحدات أصبحت منفذة بالفعل في الإصدار الحالي. تُعرض أي ميزة على أنها متاحة فقط بعد برمجتها واختبارها والتحقق منها.</p>
-<button class="btn" data-close>إغلاق</button></div></dialog>
-<footer>© <span id="year"></span> السمعو للمحاسبة والمستودعات</footer>
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.open).showModal()));
-document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
-document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
-</script>
+</style></head><body>
+<header class="site-header"><div class="shell header-inner"><a class="brand" href="#"><span class="logo">س</span><span>السمعو للمحاسبة والمستودعات</span></a><nav class="nav"><a href="#features">المزايا</a><a href="#desktop">نسخة الحاسوب</a><a href="#guide">طريقة البدء</a><a class="nav-cta" href="./app.html">افتح البرنامج</a></nav></div></header>
+<main>
+<section class="hero"><div class="shell hero-grid"><div><span class="eyebrow">✦ نظام عربي لإدارة الأعمال</span><h1>إدارة أعمالك<br><span>بوضوح وثقة.</span></h1><p class="lead">اجمع الفواتير والحسابات والمخزون في مساحة عمل واحدة. واجهة عربية مرتبة تساعدك على متابعة التفاصيل اليومية والوصول إلى بياناتك بسرعة.</p><div class="actions"><a class="btn btn-gold" href="https://github.com/smwwwly1-debug/Al-Samou-Accounting/releases/download/v1.0.25/Al-Samou-Accounting-Setup.exe">↓ تحميل Windows</a><a class="btn btn-glass" href="./app.html">تشغيل نسخة الويب ↗</a></div><p class="hero-note">الإصدار المنشور المعروف: 1.0.25 · نسخة Windows 64-bit</p></div>
+<div class="preview" aria-label="معاينة توضيحية لواجهة البرنامج"><div class="preview-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="preview-title">لوحة إدارة الأعمال · معاينة توضيحية</span></div><div class="preview-body"><div class="preview-head"><b>ملخص النشاط</b><small>نظرة عامة</small></div><div class="mini-stats"><div class="mini-stat"><small>المبيعات</small><b>••••</b></div><div class="mini-stat"><small>المخزون</small><b>••••</b></div><div class="mini-stat"><small>الحسابات</small><b>••••</b></div></div><div class="chart"><svg viewBox="0 0 500 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 95 C55 80 70 92 120 68 S205 83 250 52 S330 70 380 36 S450 45 500 18" fill="none" stroke="#3e9678" stroke-width="4" stroke-linecap="round"/><path d="M0 95 C55 80 70 92 120 68 S205 83 250 52 S330 70 380 36 S450 45 500 18 L500 120 L0 120Z" fill="#9dc8ae" opacity=".25"/></svg></div><div class="rows"><div class="row"></div><div class="row"></div><div class="row"></div></div></div></div></div></section>
+<section class="section" id="features"><div class="shell"><div class="section-head"><span class="kicker">مساحة واحدة لكل التفاصيل</span><h2>الأدوات الأساسية لعملك اليومي</h2><p>تنظيم واضح للبيانات والعمليات المتوفرة في النسخة الحالية، دون وعود بميزات غير منشورة.</p></div><div class="feature-grid">
+<article class="feature"><div class="feature-icon">▦</div><h3>المواد والمخزون</h3><p>بطاقات المواد والأكواد والباركود والكميات والتكلفة وسعر البيع وحدود التنبيه.</p></article>
+<article class="feature"><div class="feature-icon">▤</div><h3>الفواتير</h3><p>تسجيل فواتير البيع والشراء، ومتابعة الإجمالي والمدفوع والمتبقي وحركة المخزون.</p></article>
+<article class="feature"><div class="feature-icon">♙</div><h3>الزبائن والموردون</h3><p>حفظ بيانات الحسابات وأرقام التواصل ومتابعة الأرصدة المرتبطة بالعمليات.</p></article>
+<article class="feature"><div class="feature-icon">↔</div><h3>السندات المالية</h3><p>تسجيل سندات القبض والصرف وربطها بالحسابات وتحديث الرصيد ضمن العمليات المتاحة.</p></article>
+<article class="feature"><div class="feature-icon">⌕</div><h3>بحث مركز العمل</h3><p>البحث في المواد والحسابات والفواتير، مع مهام وملاحظات سريعة محفوظة على الجهاز.</p></article>
+<article class="feature"><div class="feature-icon">⤓</div><h3>النسخ والتصدير</h3><p>إنشاء نسخة احتياطية للبيانات وتصدير قوائم المواد والحسابات والفواتير بصيغة CSV.</p></article>
+</div></div></section>
+<section class="section" id="desktop"><div class="shell split"><div class="download-card"><span class="tag">نسخة سطح المكتب</span><h2>اعمل من جهاز Windows بواجهة مريحة.</h2><p>نزّل المثبّت المنشور، واتبع خطوات التثبيت لتشغيل البرنامج من سطح المكتب.</p><a class="btn btn-gold" href="https://github.com/smwwwly1-debug/Al-Samou-Accounting/releases/download/v1.0.25/Al-Samou-Accounting-Setup.exe">تحميل المثبّت EXE ↓</a></div><div class="checklist"><div class="check"><span class="check-mark">✓</span><div><b>واجهة عربية من اليمين إلى اليسار</b><span>تنظيم واضح للقوائم والصفحات باللغة العربية.</span></div></div><div class="check"><span class="check-mark">✓</span><div><b>إدارة يومية من مكان واحد</b><span>انتقل بين المواد والحسابات والفواتير والسندات.</span></div></div><div class="check"><span class="check-mark">✓</span><div><b>نسخ احتياطي واستعادة</b><span>احتفظ بنسخة من بياناتك قبل تحديثات البرنامج أو نقل الجهاز.</span></div></div><div class="check"><span class="check-mark">✓</span><div><b>نسخة ويب للتجربة</b><span>افتح نسخة الويب من المتصفح دون تثبيت.</span></div></div></div></div></section>
+<section class="section" id="guide"><div class="shell"><div class="section-head"><span class="kicker">ابدأ بخطوات بسيطة</span><h2>من التحميل إلى أول عملية</h2><p>خطوات مختصرة للوصول إلى مساحة العمل.</p></div><div class="steps"><article class="step"><h3>حمّل البرنامج</h3><p>نزّل ملف التثبيت من رابط Windows الرسمي.</p></article><article class="step"><h3>ثبّت التطبيق</h3><p>افتح ملف EXE واتبع تعليمات التثبيت على جهازك.</p></article><article class="step"><h3>جهّز بياناتك</h3><p>أدخل بيانات العمل وابدأ بإضافة المواد والحسابات، واحتفظ بنسخة احتياطية دورية.</p></article></div></div></section>
+<section class="section"><div class="shell"><div class="cta"><h2>جاهز لتنظيم أعمالك؟</h2><p>افتح نسخة الويب أو انتقل إلى صفحة الإصدارات لمعرفة الملفات المنشورة.</p><div class="actions" style="justify-content:center"><a class="btn" style="background:#1b715d;color:white" href="./app.html">فتح البرنامج</a><a class="btn" style="background:white;border:1px solid #dce5da" href="https://github.com/smwwwly1-debug/Al-Samou-Accounting/releases">كل الإصدارات</a><a class="btn" style="background:white;border:1px solid #dce5da" href="https://wa.me/905378306760" target="_blank" rel="noopener">الدعم الفني</a></div></div></div></section>
+</main><footer><div class="shell footer-inner"><span>© <span id="year"></span> السمعو للمحاسبة والمستودعات</span><span>واجهة عربية لإدارة العمل اليومي</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
 </body></html>
